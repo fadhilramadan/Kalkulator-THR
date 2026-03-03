@@ -14,8 +14,11 @@ Dibuat dengan antarmuka modern, aplikasi ini memudahkan karyawan maupun HR untuk
 - **Mobile Friendly**: Responsif untuk berbagai ukuran layar.
 
 ## 📸 Tampilan Aplikasi
+<img width="1191" height="945" alt="Screenshot 2026-03-04 030556" src="https://github.com/user-attachments/assets/6c472625-8602-4337-9fc0-b1d60b4070b5" />
 
 *Tampilan utama dan hasil perhitungan Kalkulator THR.*
+
+<img width="960" height="1344" alt="Resi_THR_1772569496166" src="https://github.com/user-attachments/assets/91f7f5fe-fd4e-493e-bbed-bf065f7d249d" />
 
 *Contoh resi THR yang dapat diunduh dalam format PNG.*
 
@@ -60,7 +63,7 @@ Aplikasi ini mengikuti pedoman resmi dari regulasi ketenagakerjaan Indonesia:
 1. Buka terminal/command prompt.
 2. Clone repository ini dengan perintah:
    ```bash
-   git clone <url-repository>
+   git clone [<url-repository>](https://github.com/fadhilramadan/Kalkulator-THR.git)
    ```
 3. Buka folder hasil clone.
 4. Klik dua kali pada file **`index.html`** untuk membuka aplikasi di browser.
