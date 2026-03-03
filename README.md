@@ -1,4 +1,4 @@
-# Kalkulator THR Indonesia (Bento Edition) 🌙💰
+# Kalkulator THR Indonesia 🌙
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
@@ -52,21 +52,11 @@ Aplikasi ini mengikuti pedoman resmi dari regulasi ketenagakerjaan Indonesia:
 - ❌ **Tunjangan Tidak Tetap** (bonus, insentif, uang lembur, dll.)
 
 ## 🚀 Cara Penggunaan
-
-### Cara 1: Download Langsung (Untuk Pengguna Umum)
 1. Download/unduh repository ini dalam format ZIP.
 2. Ekstrak file ZIP yang sudah diunduh.
 3. Buka folder hasil ekstrak.
 4. Klik dua kali pada file **`index.html`** untuk membuka aplikasi di browser (Chrome, Firefox, Edge, dll).
 
-### Cara 2: Clone Repository (Untuk Developer)
-1. Buka terminal/command prompt.
-2. Clone repository ini dengan perintah:
-   ```bash
-   git clone [<url-repository>](https://github.com/fadhilramadan/Kalkulator-THR.git)
-   ```
-3. Buka folder hasil clone.
-4. Klik dua kali pada file **`index.html`** untuk membuka aplikasi di browser.
 
 ### Setelah Aplikasi Terbuka
 1. Masukkan **Nama Karyawan**.
